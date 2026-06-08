@@ -8,7 +8,8 @@
   },
   "dependencies": {
     "aedes": "^0.51.3",
-    "websocket-stream": "^5.0.1"
+    "websocket-stream": "^5.0.1",
+    "ws": "^8.16.0"
   },
   "engines": {
     "node": ">=18.0.0"
